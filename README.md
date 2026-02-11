@@ -1,2 +1,5 @@
 # build-artifacts-experimental-693
-Automated workflow artifacts
+
+**Data Pipeline Artifacts**
+
+This repository contains processed data and intermediate results from the analytics pipeline.
